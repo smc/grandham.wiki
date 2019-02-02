@@ -13,6 +13,8 @@ https://grandham.in/api/v1/books?query=മലയാളം
 
 Filter Books
 
+By default 20 items are listed in a page, it is customisable
+
 https://grandham.in/api/v1/books?page[number]=2&page[size]=5
 
 **Authors**
