@@ -15,3 +15,14 @@ Filter Books
 
 https://grandham.in/api/v1/books?page[number]=2&page[size]=5
 
+**Authors**
+
+https://grandham.in/api/v1/authors
+
+**Libraries**
+
+https://grandham.in/api/v1/libraries
+
+**Publishers**
+
+https://grandham.in/api/v1/publishers
